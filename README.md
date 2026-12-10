@@ -48,7 +48,8 @@
 #### Desarrollo Backend
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nestjs,fastapi,graphql,apollo,kubernetes,docker,postman,prisma" />
+    <img src="https://skillicons.dev/icons?i=nestjs,fastapi,graphql,apollo,kubernetes,docker,postman,prisma"/>
+    <img src="https://skills.syvixor.com/api/icons?i=betterauth,resend,podman,laravel"/>
   </a>
 </p>
 
@@ -57,12 +58,18 @@
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=react,tailwindcss,vite,vercel" />
   </a>
+    <a href="https://skills.syvixor.com">
+    <img src="https://skills.syvixor.com/api/icons?i=lucide,expo,reactnative"/>
+  </a>
 </p>
 
 #### Bases de datos
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mysql,postgresql,redis,mongo,cassandra" />
+    <img src="https://skillicons.dev/icons?i=mysql,postgresql,redis,mongo,cassandra"/>
+  </a>
+  <a href="https://skills.syvixor.com">
+    <img src="https://skills.syvixor.com/api/icons?i=qdrant,minio,neo4j"/>
   </a>
 </p>
 
@@ -70,6 +77,28 @@
 <p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=azure,aws,terraform" />
+    <img src="https://skills.syvixor.com/api/icons?i=ansible,coolify,railway,googlecloud"/>
+  </a>
+</p>
+
+#### Automatizaciones e IA
+<p align="center">
+  <a href="https://skills.syvixor.com">
+    <img src="https://skills.syvixor.com/api/icons?i=langchain,n8n,deepseek,playwright,ollama,githubactions,huggingface,modelcontextprotocol,pytorch"/>
+  </a>
+</p>
+
+#### Manejo de sistemas
+<p align="center">
+  <a href="https://skills.syvixor.com">
+    <img src="https://skills.syvixor.com/api/icons?i=grafana,prometheus,ubuntu,gitbash,wsl,openvpn"/>
+  </a>
+</p>
+
+#### Microcontroladores, PCB y Modelado 3D
+<p align="center">
+  <a href="https://skills.syvixor.com">
+    <img src="https://skills.syvixor.com/api/icons?i=arduino,kicad,platformio,freecad,blender,esp32"/>
   </a>
 </p>
 
@@ -82,6 +111,7 @@
 <p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=kali,linux,regex,bash,py" />
+    <img src="https://skills.syvixor.com/api/icons?i=wireshark,burpsuite"/>
   </a>
 </p
 
